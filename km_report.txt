@@ -1,12 +1,12 @@
-PEBIS KM build 2026-11-29 16:29 UTC
+PEBIS KM build 2026-11-30 01:37 UTC
 ZIP sweep: 907 ZIP codes
 ZIP sweep: 146 stations found (0 ZIP lookups failed)
 station details: 146 ok, 0 failed
 feeds: 621 playable (329 clear, 292 DRM) across 146 stations
 schedules: 146 / 146 stations returned listings
 channels: 357 kept (65 clear / 292 DRM)
-Gracenote: 2/2 sources read; 9284 episode ids (+78 new), 8300 title keys on file
-S/E lookup: 516/1485 distinct episodes matched (OMDb 264, TMDB 252); calls this run OMDb 138, TMDB 159
-guide: 106306 programmes for 357/357 channels; 105468 with description, 56723 with Sxx Eyy (PBS 1, Gracenote 38550, OMDb 10820, TMDB 7352)
-guide reach: median 158 h ahead, max 166 h
-PBS listing fields seen (for tuning S/E): start_time(110667), duration(110667), show_title(110667), episode_title(110667), tvss_episode_id(110667), tvss_show_id(110667), show_tms_id(110667), episode_tms_id(110667), item_type(110667), show_description(110667), episode_description(110667), listing_image(110667)
+Gracenote: 2/2 sources read; 9284 episode ids (+0 new), 8300 title keys on file
+S/E lookup: 512/1480 distinct episodes matched (OMDb 262, TMDB 250); calls this run OMDb 4, TMDB 5
+guide: 99930 programmes for 357/357 channels; 99162 with description, 53366 with Sxx Eyy (PBS 1, Gracenote 35872, OMDb 10366, TMDB 7127)
+guide reach: median 148 h ahead, max 156 h
+PBS listing fields seen (for tuning S/E): start_time(110603), duration(110603), show_title(110603), episode_title(110603), tvss_episode_id(110603), tvss_show_id(110603), show_tms_id(110603), episode_tms_id(110603), item_type(110603), show_description(110603), episode_description(110603), listing_image(110603)
