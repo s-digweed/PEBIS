@@ -180,7 +180,7 @@ https://urs-anonymous-detect.pbs.org/redirect/04d8c0ace2ad45b1b31bd7b6a1cde8ef/
 #EXTINF:-1 tvg-id="KVIE.ga-france-24" tvg-name="KVIE ga-france-24" tvg-logo="https://image.pbs.org/stations/kvie-color-cobranded-logo-8vr1GYl.png" group-title="California",KVIE ga-france-24
 https://urs.pbs.org/redirect/5f86e466dc9c4e8fbd0a8813a204f7f8/
 
-#EXTINF:-1 tvg-id="KVIE.ga-local-subchannel-1" tvg-name="KVIE KVIE2" tvg-logo="https://image.pbs.org/stations/kvie-color-cobranded-logo-8vr1GYl.png" group-title="California",KVIE KVIE2
+#EXTINF:-1 tvg-id="KVIE.ga-local-subchannel-1" tvg-name="KVIE Local 1" tvg-logo="https://image.pbs.org/stations/kvie-color-cobranded-logo-8vr1GYl.png" group-title="California",KVIE Local 1
 https://urs.pbs.org/redirect/8833216261f34f6ebd379f35f46435c0/
 
 #EXTINF:-1 tvg-id="KRCB.ga-main" tvg-name="Northern California Public Media (KRCB)" tvg-logo="https://image.pbs.org/stations/krcb-color-cobranded-logo-7HSmaEx.png" group-title="California",Northern California Public Media (KRCB)
@@ -772,7 +772,7 @@ https://urs-anonymous-detect.pbs.org/redirect/b17642ffdcd84f6c93a934855281e9ef/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/7a5f3c9248af456e8282ac8374abc194/
 
-#EXTINF:-1 tvg-id="WFWA.ga-local-subchannel-1" tvg-name="WFWA PBS FWx" tvg-logo="https://image.pbs.org/stations/wfwa-color-cobranded-logo-Eh9AO96.png" group-title="Indiana",WFWA PBS FWx
+#EXTINF:-1 tvg-id="WFWA.ga-local-subchannel-1" tvg-name="WFWA Local 1" tvg-logo="https://image.pbs.org/stations/wfwa-color-cobranded-logo-Eh9AO96.png" group-title="Indiana",WFWA Local 1
 https://urs.pbs.org/redirect/6bc64d6a0d6d4e80be177d4bda8d98ab/
 
 #EXTINF:-1 tvg-id="WFYI.ga-main" tvg-name="WFYI Indianapolis (WFYI)" tvg-logo="https://image.pbs.org/stations/wfyi-color-cobranded-logo-1R1n6eX.png" group-title="Indiana",WFYI Indianapolis (WFYI)
@@ -1277,7 +1277,7 @@ https://urs-anonymous-detect.pbs.org/redirect/2934dc7e10d2424c9207e2481368f8d2/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/ee8f8f170ddc45a9ba39350d31467de3/
 
-#EXTINF:-1 tvg-id="KUON.ga-local-subchannel-1" tvg-name="KUON NE-World" tvg-logo="https://image.pbs.org/stations/kuon-color-cobranded-logo-PK01d9T.png" group-title="Nebraska",KUON NE-World
+#EXTINF:-1 tvg-id="KUON.ga-local-subchannel-1" tvg-name="KUON Local 1" tvg-logo="https://image.pbs.org/stations/kuon-color-cobranded-logo-PK01d9T.png" group-title="Nebraska",KUON Local 1
 https://urs.pbs.org/redirect/c7e200414e0545fdbf9a89baf35b85ed/
 
 #EXTINF:-1 tvg-id="KUON.ga-main" tvg-name="Nebraska Public Media (KUON)" tvg-logo="https://image.pbs.org/stations/kuon-color-cobranded-logo-PK01d9T.png" group-title="Nebraska",Nebraska Public Media (KUON)
@@ -1299,7 +1299,7 @@ https://urs-anonymous-detect.pbs.org/redirect/ae9deebdcb42430b80aa62e67e04b188/
 #EXTINF:-1 tvg-id="KLVX.ga-france-24" tvg-name="KLVX ga-france-24" tvg-logo="https://image.pbs.org/stations/klvx-color-cobranded-logo-xVjR7SI.png" group-title="Nevada",KLVX ga-france-24
 https://urs.pbs.org/redirect/96d915f68ce441dc9e0c5661351c1c3f/
 
-#EXTINF:-1 tvg-id="KNPB.ga-local-subchannel-1" tvg-name="KNPB PBS Reno Create" tvg-logo="https://image.pbs.org/stations/knpb-color-cobranded-logo-Y7ubSS4.png" group-title="Nevada",KNPB PBS Reno Create
+#EXTINF:-1 tvg-id="KNPB.ga-local-subchannel-1" tvg-name="KNPB Local 1" tvg-logo="https://image.pbs.org/stations/knpb-color-cobranded-logo-Y7ubSS4.png" group-title="Nevada",KNPB Local 1
 https://urs.pbs.org/redirect/94b7643b51ab46c5a34467b521d204d1/
 
 #EXTINF:-1 tvg-id="KLVX.kids-main" tvg-name="PBS KIDS (KLVX)" tvg-logo="https://image.pbs.org/stations/klvx-color-cobranded-logo-xVjR7SI.png" group-title="Nevada",PBS KIDS (KLVX)
