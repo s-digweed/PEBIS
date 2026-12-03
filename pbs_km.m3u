@@ -141,6 +141,9 @@ https://urs-anonymous-detect.pbs.org/redirect/59ebdf6b29dc4464b259b55d815c57f2/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/dd634bb7d2a14e438e64d99aeaea914f/
 
+#EXTINF:-1 tvg-id="KOCE.ga-france-24" tvg-name="KOCE ga-france-24" tvg-logo="https://image.pbs.org/stations/koce-color-cobranded-logo-adqN8w0.png" group-title="California",KOCE ga-france-24
+https://urs.pbs.org/redirect/93a40b221f2542969be0f61b35675c08/
+
 #EXTINF:-1 tvg-id="KOCE.ga-local-subchannel-1" tvg-name="KOCE PBS SoCal Plus" tvg-logo="https://image.pbs.org/stations/koce-color-cobranded-logo-adqN8w0.png" group-title="California",KOCE PBS SoCal Plus
 https://urs.pbs.org/redirect/c58a6b8171924d8880676fd4011205af/
 
@@ -1076,6 +1079,9 @@ https://urs-anonymous-detect.pbs.org/redirect/b93b8a1e7959418fa1a872d4f2f6d3cb/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/9c9438ad88ea411fbc45c3d0ac065b54/
 
+#EXTINF:-1 tvg-id="WCMU.ga-france-24" tvg-name="WCMU ga-france-24" tvg-logo="https://image.pbs.org/stations/wcmu-color-cobranded-logo-0YMvnSJ.png" group-title="Michigan",WCMU ga-france-24
+https://urs.pbs.org/redirect/55028250b86c463ca30f7e2e88aab1f1/
+
 #EXTINF:-1 tvg-id="WCMU.ga-main" tvg-name="WCMU Public Television (WCMU)" tvg-logo="https://image.pbs.org/stations/wcmu-color-cobranded-logo-0YMvnSJ.png" group-title="Michigan",WCMU Public Television (WCMU)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -1276,6 +1282,9 @@ https://urs-anonymous-detect.pbs.org/redirect/2934dc7e10d2424c9207e2481368f8d2/
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.9.0
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/ee8f8f170ddc45a9ba39350d31467de3/
+
+#EXTINF:-1 tvg-id="KUON.ga-local-subchannel-2" tvg-name="KUON NE-Create" tvg-logo="https://image.pbs.org/stations/kuon-color-cobranded-logo-PK01d9T.png" group-title="Nebraska",KUON NE-Create
+https://urs.pbs.org/redirect/df05f4c270af4af5b81103f2f77a30e7/
 
 #EXTINF:-1 tvg-id="KUON.ga-local-subchannel-1" tvg-name="KUON NE-World" tvg-logo="https://image.pbs.org/stations/kuon-color-cobranded-logo-PK01d9T.png" group-title="Nebraska",KUON NE-World
 https://urs.pbs.org/redirect/c7e200414e0545fdbf9a89baf35b85ed/
