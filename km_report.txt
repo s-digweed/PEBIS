@@ -1,12 +1,12 @@
-PEBIS KM build 2026-12-04 16:22 UTC
+PEBIS KM build 2026-12-05 02:03 UTC
 ZIP sweep: 907 ZIP codes
 ZIP sweep: 146 stations found (0 ZIP lookups failed)
 station details: 146 ok, 0 failed
 feeds: 624 playable (332 clear, 292 DRM) across 146 stations
 schedules: 146 / 146 stations returned listings
 channels: 360 kept (68 clear / 292 DRM)
-Gracenote: 2/2 sources read; 9655 episode ids (+78 new), 8622 title keys on file
-S/E lookup: 540/1609 distinct episodes matched (OMDb 270, TMDB 270); calls this run OMDb 87, TMDB 69
-guide: 109556 programmes for 360/360 channels; 108696 with description, 65576 with Sxx Eyy (PBS 1, Gracenote 47634, OMDb 9511, TMDB 8430)
-guide reach: median 158 h ahead, max 166 h
+Gracenote: 2/2 sources read; 9655 episode ids (+0 new), 8622 title keys on file
+S/E lookup: 540/1610 distinct episodes matched (OMDb 270, TMDB 270); calls this run OMDb 2, TMDB 0
+guide: 102203 programmes for 360/360 channels; 101387 with description, 60496 with Sxx Eyy (PBS 1, Gracenote 43194, OMDb 9028, TMDB 8273)
+guide reach: median 148 h ahead, max 156 h
 PBS listing fields seen (for tuning S/E): start_time(114192), duration(114192), show_title(114192), episode_title(114192), tvss_episode_id(114192), tvss_show_id(114192), show_tms_id(114192), episode_tms_id(114192), item_type(114192), show_description(114192), episode_description(114192), listing_image(114192)
