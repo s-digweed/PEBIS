@@ -496,6 +496,9 @@ https://urs-anonymous-detect.pbs.org/redirect/555651b155cc493693e7290e40b542e2/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/727da410a4794a27a0d730340e687ae4/
 
+#EXTINF:-1 tvg-id="WJCT.ga-france-24" tvg-name="WJCT ga-france-24" tvg-logo="https://image.pbs.org/stations/wjct-color-cobranded-logo-HY1ohKx.png" group-title="Florida",WJCT ga-france-24
+https://urs.pbs.org/redirect/357e5b11dd2749fbb6d24258a1af2e18/
+
 #EXTINF:-1 tvg-id="WLRN.ga-main" tvg-name="WLRN Public Media (WLRN)" tvg-logo="https://image.pbs.org/stations/wlrn-color-cobranded-logo-gsKo7Tp.png" group-title="Florida",WLRN Public Media (WLRN)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -1193,6 +1196,9 @@ https://urs-anonymous-detect.pbs.org/redirect/f2957c4ec08e4a008c0f4deb5898b1ca/
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.9.0
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/b892b71e57cf45659860102253535120/
+
+#EXTINF:-1 tvg-id="WMPN.ga-france-24" tvg-name="WMPN ga-france-24" tvg-logo="https://image.pbs.org/stations/wmpn-color-cobranded-logo-3XatXx3.png" group-title="Mississippi",WMPN ga-france-24
+https://urs.pbs.org/redirect/08a2a80da2a9436690a493b94c3f21fe/
 
 #EXTINF:-1 tvg-id="KCPT.ga-main" tvg-name="Kansas City PBS (KCPT)" tvg-logo="https://image.pbs.org/stations/kcpt-color-cobranded-logo-gWmfwnu.png" group-title="Missouri",Kansas City PBS (KCPT)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1911,6 +1917,9 @@ https://urs-anonymous-detect.pbs.org/redirect/d290cac54314405082cebecdd6a81d29/
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=okhttp/4.9.0
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/05f4219fa48443f68e373dc08c95b2d0/
+
+#EXTINF:-1 tvg-id="WVIA.ga-france-24" tvg-name="WVIA ga-france-24" tvg-logo="https://image.pbs.org/stations/wvia-color-cobranded-logo-rrFa2LP.png" group-title="Pennsylvania",WVIA ga-france-24
+https://urs.pbs.org/redirect/988a64044bdd442a96a01aa9673acd02/
 
 #EXTINF:-1 tvg-id="WVIA.ga-main" tvg-name="WVIA Public Media (WVIA)" tvg-logo="https://image.pbs.org/stations/wvia-color-cobranded-logo-rrFa2LP.png" group-title="Pennsylvania",WVIA Public Media (WVIA)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
