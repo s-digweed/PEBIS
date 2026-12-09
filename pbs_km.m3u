@@ -349,6 +349,9 @@ https://urs-anonymous-detect.pbs.org/redirect/59c0fc8307f74488be325afed3bf84ea/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/267f9b6bae3441a69245a5e9ac5c2e0e/
 
+#EXTINF:-1 tvg-id="WEDH.ga-france-24" tvg-name="WEDH ga-france-24" tvg-logo="https://image.pbs.org/stations/wedh-color-cobranded-logo-L83IXhl.png" group-title="Connecticut",WEDH ga-france-24
+https://urs.pbs.org/redirect/148ad24d2fce46798c11735ab9511c43/
+
 #EXTINF:-1 tvg-id="WHUT.kids-main" tvg-name="PBS KIDS (WHUT)" tvg-logo="https://image.pbs.org/stations/whut-color-cobranded-logo-bttW4eg.png" group-title="District of Columbia",PBS KIDS (WHUT)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
