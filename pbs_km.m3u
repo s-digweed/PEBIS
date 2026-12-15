@@ -1770,6 +1770,9 @@ https://urs-anonymous-detect.pbs.org/redirect/bbdb655dea2940188bdc6294880a3a76/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/7a08ba34b85f4ac1ba4633c151dcc9f2/
 
+#EXTINF:-1 tvg-id="KOPB.ga-local-subchannel-1" tvg-name="KOPB OPB World" tvg-logo="https://image.pbs.org/stations/kopb-color-cobranded-logo-YAY2tXw.png" group-title="Oregon",KOPB OPB World
+https://urs.pbs.org/redirect/60bfc16204414840801a03d594258e3c/
+
 #EXTINF:-1 tvg-id="KSYS.ga-france-24" tvg-name="KSYS ga-france-24" tvg-logo="https://image.pbs.org/stations/ksys-color-cobranded-logo-sJv2qEz.png" group-title="Oregon",KSYS ga-france-24
 https://urs.pbs.org/redirect/46f6676fd3174e5797b181a664119d5b/
 
