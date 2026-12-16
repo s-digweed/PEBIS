@@ -1069,7 +1069,7 @@ https://urs-anonymous-detect.pbs.org/redirect/b205771e5ecc430cbf5074e4c0d776de/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/2e3eeab89e294ab99c056dab4eec878b/
 
-#EXTINF:-1 tvg-id="WNMU.kids-main" tvg-name="PBS KIDS (WNMU)" tvg-logo="https://image.pbs.org/stations/wnmu-color-cobranded-logo-7MChUjy.png" group-title="Michigan",PBS KIDS (WNMU)
+#EXTINF:-1 tvg-id="WNMU.kids-main" tvg-name="PBS KIDS (WNMU)" tvg-logo="https://image.pbs.org/stations/wnmu-color-cobranded-logo-YQ1TDVX.png" group-title="Michigan",PBS KIDS (WNMU)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://proxy.drm.pbs.org/license/widevine/est-dash|User-Agent=okhttp/4.9.0|R{SSM}|
@@ -1112,7 +1112,7 @@ https://urs-anonymous-detect.pbs.org/redirect/ff0cf33dae9e4cd1b35043910393eab2/
 #EXTVLCOPT:http-user-agent=okhttp/4.9.0
 https://urs-anonymous-detect.pbs.org/redirect/57b31ddfe30a4a39ba1e4ddad51c28cc/
 
-#EXTINF:-1 tvg-id="WNMU.ga-main" tvg-name="WNMU-TV PBS (WNMU)" tvg-logo="https://image.pbs.org/stations/wnmu-color-cobranded-logo-7MChUjy.png" group-title="Michigan",WNMU-TV PBS (WNMU)
+#EXTINF:-1 tvg-id="WNMU.ga-main" tvg-name="WNMU-TV PBS (WNMU)" tvg-logo="https://image.pbs.org/stations/wnmu-color-cobranded-logo-YQ1TDVX.png" group-title="Michigan",WNMU-TV PBS (WNMU)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://proxy.drm.pbs.org/license/widevine/6e895f32-9209-41d0-9bbf-29802feef0ce-dash|User-Agent=okhttp/4.9.0|R{SSM}|
