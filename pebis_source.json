@@ -1,78 +1,5 @@
 {
   "channels": {
-    "WBIQ": {
-      "states": [
-        "AL",
-        "GA",
-        "FL",
-        "MS",
-        "TN"
-      ],
-      "name": "APT",
-      "logo": "https://image.pbs.org/stations/wbiq-white-logo-bviyQMA.png",
-      "url": "https://wbiqdt.lls.pbs.org/lls/wbiqdt/wbiqdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/3c47b4f6-7d31-483f-9438-f17b5aa1037a-dash",
-      "programs": [],
-      "description": "Learn Something New Every Day"
-    },
-    "WFSU": {
-      "states": [
-        "AL",
-        "GA",
-        "FL"
-      ],
-      "name": "WFSU",
-      "logo": "https://image.pbs.org/stations/wfsu-black-logo-lbSfu24.png",
-      "url": "https://wfsudt.lls.pbs.org/lls/wfsudt/wfsudt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/353144b3-1d80-4446-a924-a4a77641f641-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WGTV": {
-      "states": [
-        "AL",
-        "GA",
-        "FL",
-        "NC",
-        "SC",
-        "TN"
-      ],
-      "name": "GPB",
-      "logo": "https://image.pbs.org/stations/wgtv-white-logo-uy77gYJ.png",
-      "url": "https://wgtvdt.lls.pbs.org/lls/wgtvdt/wgtvdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/7adc8ccc-1cc4-473f-99e4-98f12cc01eae-dash",
-      "programs": [],
-      "description": "Worth Sharing"
-    },
-    "WMPN": {
-      "states": [
-        "AL",
-        "AR",
-        "LA",
-        "MS",
-        "TN"
-      ],
-      "name": "MPB",
-      "logo": "https://image.pbs.org/stations/wmpn-white-logo-mNSRT4e.png",
-      "url": "https://wmpndt.lls.pbs.org/lls/wmpndt/wmpndt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/9f106c58-06b4-4b0a-b328-1721fd590df6-dash",
-      "programs": [],
-      "description": "Mississippi is our Mission."
-    },
-    "WTCI": {
-      "states": [
-        "AL",
-        "GA",
-        "NC",
-        "TN"
-      ],
-      "name": "WTCI PBS",
-      "logo": "https://image.pbs.org/stations/wtci-white-logo-9jyIqxj.png",
-      "url": "https://wtcidt.lls.pbs.org/lls/wtcidt/wtcidt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/b7467d47-12de-4ff1-aaa8-fb8f78e215ee-dash",
-      "programs": [],
-      "description": ""
-    },
     "KAET": {
       "states": [
         "AZ"
@@ -137,6 +64,101 @@
       "license": "https://proxy.drm.pbs.org/license/widevine/aff94b9b-3ebb-4fe3-aa3c-dd3a30193740-dash",
       "programs": [],
       "description": "Utah's Storyteller"
+    },
+    "KAKM": {
+      "states": [
+        "AK"
+      ],
+      "name": "AK",
+      "logo": "https://image.pbs.org/stations/kakm-black-logo-V8b5P0g.png",
+      "url": "https://kakmdt.lls.pbs.org/lls/kakmdt/kakmdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/aa7d0d8a-0cf6-4f43-b780-fdfbe39c9e1f-dash",
+      "programs": [],
+      "description": "Connecting Alaskans. Life Informed."
+    },
+    "KUAC": {
+      "states": [
+        "AK"
+      ],
+      "name": "KUAC",
+      "logo": "https://image.pbs.org/stations/kuac-black-logo-YhkCynr.png",
+      "url": "https://kuacdt.lls.pbs.org/lls/kuacdt/kuacdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/cc10cf62-bf08-4977-8450-89c6a6f42d76-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WBIQ": {
+      "states": [
+        "AL",
+        "FL",
+        "GA",
+        "MS",
+        "TN"
+      ],
+      "name": "APT",
+      "logo": "https://image.pbs.org/stations/wbiq-white-logo-bviyQMA.png",
+      "url": "https://wbiqdt.lls.pbs.org/lls/wbiqdt/wbiqdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/3c47b4f6-7d31-483f-9438-f17b5aa1037a-dash",
+      "programs": [],
+      "description": "Learn Something New Every Day"
+    },
+    "WFSU": {
+      "states": [
+        "AL",
+        "FL",
+        "GA"
+      ],
+      "name": "WFSU",
+      "logo": "https://image.pbs.org/stations/wfsu-black-logo-lbSfu24.png",
+      "url": "https://wfsudt.lls.pbs.org/lls/wfsudt/wfsudt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/353144b3-1d80-4446-a924-a4a77641f641-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WGTV": {
+      "states": [
+        "AL",
+        "FL",
+        "GA",
+        "NC",
+        "SC",
+        "TN"
+      ],
+      "name": "GPB",
+      "logo": "https://image.pbs.org/stations/wgtv-white-logo-uy77gYJ.png",
+      "url": "https://wgtvdt.lls.pbs.org/lls/wgtvdt/wgtvdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/7adc8ccc-1cc4-473f-99e4-98f12cc01eae-dash",
+      "programs": [],
+      "description": "Worth Sharing"
+    },
+    "WMPN": {
+      "states": [
+        "AL",
+        "AR",
+        "LA",
+        "MS",
+        "TN"
+      ],
+      "name": "MPB",
+      "logo": "https://image.pbs.org/stations/wmpn-white-logo-mNSRT4e.png",
+      "url": "https://wmpndt.lls.pbs.org/lls/wmpndt/wmpndt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/9f106c58-06b4-4b0a-b328-1721fd590df6-dash",
+      "programs": [],
+      "description": "Mississippi is our Mission."
+    },
+    "WTCI": {
+      "states": [
+        "AL",
+        "GA",
+        "NC",
+        "TN"
+      ],
+      "name": "WTCI PBS",
+      "logo": "https://image.pbs.org/stations/wtci-white-logo-9jyIqxj.png",
+      "url": "https://wtcidt.lls.pbs.org/lls/wtcidt/wtcidt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/b7467d47-12de-4ff1-aaa8-fb8f78e215ee-dash",
+      "programs": [],
+      "description": ""
     },
     "KETS": {
       "states": [
@@ -210,135 +232,6 @@
       "logo": "https://image.pbs.org/stations/wlpb-black-logo-aTtdskx.png",
       "url": "https://wlpbdt.lls.pbs.org/lls/wlpbdt/wlpbdt-dash-drm/dash-drm.mpd",
       "license": "https://proxy.drm.pbs.org/license/widevine/c3189c40-021c-4946-be9c-563a61bd06d5-dash",
-      "programs": [],
-      "description": ""
-    },
-    "KAKM": {
-      "states": [
-        "AK"
-      ],
-      "name": "AK",
-      "logo": "https://image.pbs.org/stations/kakm-black-logo-V8b5P0g.png",
-      "url": "https://kakmdt.lls.pbs.org/lls/kakmdt/kakmdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/aa7d0d8a-0cf6-4f43-b780-fdfbe39c9e1f-dash",
-      "programs": [],
-      "description": "Connecting Alaskans. Life Informed."
-    },
-    "KUAC": {
-      "states": [
-        "AK"
-      ],
-      "name": "KUAC",
-      "logo": "https://image.pbs.org/stations/kuac-black-logo-YhkCynr.png",
-      "url": "https://kuacdt.lls.pbs.org/lls/kuacdt/kuacdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/cc10cf62-bf08-4977-8450-89c6a6f42d76-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WETA": {
-      "states": [
-        "DC",
-        "MD",
-        "VA",
-        "WV"
-      ],
-      "name": "WETA",
-      "logo": "https://image.pbs.org/stations/weta-white-logo-GoBpN2R.png",
-      "url": "https://wetadt.lls.pbs.org/lls/wetadt/wetadt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/b3a4e75a-4462-4884-af3d-00d675df10a3-dash",
-      "programs": [],
-      "description": "Public television and classical music for Greater Washington"
-    },
-    "WHUT": {
-      "states": [
-        "DC",
-        "MD",
-        "VA",
-        "WV"
-      ],
-      "name": "WHUT",
-      "logo": "https://image.pbs.org/stations/whut-black-logo-1sFxoRX.png",
-      "url": "https://whutdt.lls.pbs.org/lls/whutdt/whutdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/de2b6116-b8cc-4cf3-b917-bc9106fdc7de-dash",
-      "programs": [],
-      "description": "WHUT - \"Your Stories - Your Station\""
-    },
-    "WMPB": {
-      "states": [
-        "DC",
-        "DE",
-        "MD",
-        "PA",
-        "VA",
-        "WV"
-      ],
-      "name": "MPT",
-      "logo": "https://image.pbs.org/stations/wmpb-black-logo-tWTgPFE.png",
-      "url": "https://wmpbdt.lls.pbs.org/lls/wmpbdt/wmpbdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/b487740a-48e6-4494-a0bb-21d807e49681-dash",
-      "programs": [],
-      "description": "TV Worth Watching"
-    },
-    "WPBA": {
-      "states": [
-        "GA"
-      ],
-      "name": "WABE",
-      "logo": "https://image.pbs.org/stations/wpba-black-logo-qBtH02z.png",
-      "url": "https://wabedt.lls.pbs.org/lls/wabedt/wabedt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/bc36b633-5514-4062-935d-9c8f400ebf4a-dash",
-      "programs": [],
-      "description": "Amplifying Atlanta"
-    },
-    "WJCT": {
-      "states": [
-        "GA",
-        "FL"
-      ],
-      "name": "Jax PBS",
-      "logo": "https://image.pbs.org/stations/wjct-white-logo-pn9hiwp.png",
-      "url": "https://wjctdt.lls.pbs.org/lls/wjctdt/wjctdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/09a284cb-6c79-44ac-a327-80b0150b31e0-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WRLK": {
-      "states": [
-        "GA",
-        "NC",
-        "SC"
-      ],
-      "name": "SCETV",
-      "logo": "https://image.pbs.org/stations/wrlk-black-logo-vH7CX5j.png",
-      "url": "https://wrlkdt.lls.pbs.org/lls/wrlkdt/wrlkdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/e8e77fe2-edc3-4ca6-a089-5418ca1878c4-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WUFT": {
-      "states": [
-        "GA",
-        "FL"
-      ],
-      "name": "WUFT",
-      "logo": "https://image.pbs.org/stations/wuft-black-logo-tdy8iSa.png",
-      "url": "https://wuftdt.lls.pbs.org/lls/wuftdt/wuftdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/ad6577ac-0654-4954-abc1-12a370bb2567-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WUNC": {
-      "states": [
-        "GA",
-        "NC",
-        "SC",
-        "TN",
-        "VA"
-      ],
-      "name": "PBS NC",
-      "logo": "https://image.pbs.org/stations/wunc-white-logo-wqHDvYt.png",
-      "url": "https://wuncdt.lls.pbs.org/lls/wuncdt/wuncdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/52630c12-74f1-467c-97fa-d857cc324ab9-dash",
       "programs": [],
       "description": ""
     },
@@ -478,119 +371,6 @@
       "programs": [],
       "description": "Learning for Life"
     },
-    "WHYY": {
-      "states": [
-        "DE",
-        "MD",
-        "NJ",
-        "NY",
-        "PA",
-        "VA"
-      ],
-      "name": "WHYY",
-      "logo": "https://image.pbs.org/stations/whyy-white-logo-JaAkL3V.png",
-      "url": "https://whyydt.lls.pbs.org/lls/whyydt/whyydt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/cffc710e-35c4-4435-a544-424f2d335037-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WLVT": {
-      "states": [
-        "DE",
-        "MD",
-        "NJ",
-        "NY",
-        "PA"
-      ],
-      "name": "PBS39",
-      "logo": "https://image.pbs.org/stations/wlvt-black-logo-0DyVrFq.png",
-      "url": "https://wlvtdt.lls.pbs.org/lls/wlvtdt/wlvtdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/f0a899d3-f1b2-46b7-9f1d-2bf75db8b608-dash",
-      "programs": [],
-      "description": "Serving Eastern Pennsylvania and Western New Jersey."
-    },
-    "WNJT": {
-      "states": [
-        "DE",
-        "CT",
-        "MD",
-        "NJ",
-        "NY",
-        "PA"
-      ],
-      "name": "NJ PBS",
-      "logo": "https://image.pbs.org/stations/wnjt-white-logo-AkB2CfP.png",
-      "url": "https://wnjtdt.lls.pbs.org/lls/wnjtdt/wnjtdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/4211290e-ce30-49e5-9be1-2c412c5b3278-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WEDU": {
-      "states": [
-        "FL"
-      ],
-      "name": "WEDU PBS",
-      "logo": "https://image.pbs.org/stations/wedu-white-logo-DsiHQiG.png",
-      "url": "https://wedudt.lls.pbs.org/lls/wedudt/wedudt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/d0d2211a-a8d3-4887-a878-bd44e319ca1b-dash",
-      "programs": [],
-      "description": "West Central Florida's Primary PBS Station"
-    },
-    "WGCU": {
-      "states": [
-        "FL"
-      ],
-      "name": "WGCU-PBS",
-      "logo": "https://image.pbs.org/stations/wgcu-white-logo-H13JpRR.png",
-      "url": "https://wgcudt.lls.pbs.org/lls/wgcudt/wgcudt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/8d446bc8-d0c8-4484-8412-1abf8f70bc52-dash",
-      "programs": [],
-      "description": "PBS and NPR for Southwest Florida"
-    },
-    "WPBT": {
-      "states": [
-        "FL"
-      ],
-      "name": "South Florida PBS",
-      "logo": "https://image.pbs.org/stations/wpbt-white-logo-AsL5Ujb.png",
-      "url": "https://wpbtdt.lls.pbs.org/lls/wpbtdt/wpbtdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/b675a937-fe2b-43bf-bc43-fa8d97c330e5-dash",
-      "programs": [],
-      "description": ""
-    },
-    "ZECP": {
-      "states": [
-        "FL"
-      ],
-      "name": "Emerald Coast PBS",
-      "logo": "https://image.pbs.org/stations/zecp-white-logo-yNuvPBk.png",
-      "url": "https://zecpdt.lls.pbs.org/lls/zecpdt/zecpdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/5923b641-9ec4-4c38-98b8-1d2fed451602-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WUCF": {
-      "states": [
-        "FL"
-      ],
-      "name": "WUCF",
-      "logo": "https://image.pbs.org/stations/wucf-white-logo-V1vKG77.png",
-      "url": "https://wucfdt.lls.pbs.org/lls/wucfdt/wucfdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/8afdeb3f-788a-4df8-a186-a44c694e6a0d-dash",
-      "programs": [],
-      "description": "We Change Live."
-    },
-    "WLRN": {
-      "states": [
-        "FL"
-      ],
-      "name": "WLRN",
-      "logo": "https://image.pbs.org/stations/wlrn-white-logo-aCpUiDl.png",
-      "url": "https://wlrndt.lls.pbs.org/lls/wlrndt/wlrndt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/491036b4-862e-4db9-9932-ff4e821b0e9d-dash",
-      "programs": [],
-      "description": "WLRN Public Radio and Television"
-    },
     "KRMA": {
       "states": [
         "CO",
@@ -647,8 +427,8 @@
     "KUON": {
       "states": [
         "CO",
-        "IA",
         "KS",
+        "IA",
         "MO",
         "NE",
         "SD",
@@ -660,6 +440,140 @@
       "license": "https://proxy.drm.pbs.org/license/widevine/d76be02b-14be-4a53-b3b9-b9f5331e0b5e-dash",
       "programs": [],
       "description": ""
+    },
+    "WETA": {
+      "states": [
+        "DC",
+        "MD",
+        "WV",
+        "VA"
+      ],
+      "name": "WETA",
+      "logo": "https://image.pbs.org/stations/weta-white-logo-GoBpN2R.png",
+      "url": "https://wetadt.lls.pbs.org/lls/wetadt/wetadt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/b3a4e75a-4462-4884-af3d-00d675df10a3-dash",
+      "programs": [],
+      "description": "Public television and classical music for Greater Washington"
+    },
+    "WHUT": {
+      "states": [
+        "DC",
+        "MD",
+        "WV",
+        "VA"
+      ],
+      "name": "WHUT",
+      "logo": "https://image.pbs.org/stations/whut-black-logo-1sFxoRX.png",
+      "url": "https://whutdt.lls.pbs.org/lls/whutdt/whutdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/de2b6116-b8cc-4cf3-b917-bc9106fdc7de-dash",
+      "programs": [],
+      "description": "WHUT - \"Your Stories - Your Station\""
+    },
+    "WMPB": {
+      "states": [
+        "DC",
+        "DE",
+        "MD",
+        "PA",
+        "WV",
+        "VA"
+      ],
+      "name": "MPT",
+      "logo": "https://image.pbs.org/stations/wmpb-black-logo-tWTgPFE.png",
+      "url": "https://wmpbdt.lls.pbs.org/lls/wmpbdt/wmpbdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/b487740a-48e6-4494-a0bb-21d807e49681-dash",
+      "programs": [],
+      "description": "TV Worth Watching"
+    },
+    "WEDU": {
+      "states": [
+        "FL"
+      ],
+      "name": "WEDU PBS",
+      "logo": "https://image.pbs.org/stations/wedu-white-logo-DsiHQiG.png",
+      "url": "https://wedudt.lls.pbs.org/lls/wedudt/wedudt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/d0d2211a-a8d3-4887-a878-bd44e319ca1b-dash",
+      "programs": [],
+      "description": "West Central Florida's Primary PBS Station"
+    },
+    "WGCU": {
+      "states": [
+        "FL"
+      ],
+      "name": "WGCU-PBS",
+      "logo": "https://image.pbs.org/stations/wgcu-white-logo-H13JpRR.png",
+      "url": "https://wgcudt.lls.pbs.org/lls/wgcudt/wgcudt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/8d446bc8-d0c8-4484-8412-1abf8f70bc52-dash",
+      "programs": [],
+      "description": "PBS and NPR for Southwest Florida"
+    },
+    "WJCT": {
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "name": "Jax PBS",
+      "logo": "https://image.pbs.org/stations/wjct-white-logo-pn9hiwp.png",
+      "url": "https://wjctdt.lls.pbs.org/lls/wjctdt/wjctdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/09a284cb-6c79-44ac-a327-80b0150b31e0-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WPBT": {
+      "states": [
+        "FL"
+      ],
+      "name": "South Florida PBS",
+      "logo": "https://image.pbs.org/stations/wpbt-white-logo-AsL5Ujb.png",
+      "url": "https://wpbtdt.lls.pbs.org/lls/wpbtdt/wpbtdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/b675a937-fe2b-43bf-bc43-fa8d97c330e5-dash",
+      "programs": [],
+      "description": ""
+    },
+    "ZECP": {
+      "states": [
+        "FL"
+      ],
+      "name": "Emerald Coast PBS",
+      "logo": "https://image.pbs.org/stations/zecp-white-logo-yNuvPBk.png",
+      "url": "https://zecpdt.lls.pbs.org/lls/zecpdt/zecpdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/5923b641-9ec4-4c38-98b8-1d2fed451602-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WUCF": {
+      "states": [
+        "FL"
+      ],
+      "name": "WUCF",
+      "logo": "https://image.pbs.org/stations/wucf-white-logo-V1vKG77.png",
+      "url": "https://wucfdt.lls.pbs.org/lls/wucfdt/wucfdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/8afdeb3f-788a-4df8-a186-a44c694e6a0d-dash",
+      "programs": [],
+      "description": "We Change Live."
+    },
+    "WUFT": {
+      "states": [
+        "FL",
+        "GA"
+      ],
+      "name": "WUFT",
+      "logo": "https://image.pbs.org/stations/wuft-black-logo-tdy8iSa.png",
+      "url": "https://wuftdt.lls.pbs.org/lls/wuftdt/wuftdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/ad6577ac-0654-4954-abc1-12a370bb2567-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WLRN": {
+      "states": [
+        "FL"
+      ],
+      "name": "WLRN",
+      "logo": "https://image.pbs.org/stations/wlrn-white-logo-aCpUiDl.png",
+      "url": "https://wlrndt.lls.pbs.org/lls/wlrndt/wlrndt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/491036b4-862e-4db9-9932-ff4e821b0e9d-dash",
+      "programs": [],
+      "description": "WLRN Public Radio and Television"
     },
     "WEDH": {
       "states": [
@@ -735,6 +649,22 @@
       "programs": [],
       "description": "Media with Impact"
     },
+    "WNJT": {
+      "states": [
+        "CT",
+        "DE",
+        "MD",
+        "NJ",
+        "NY",
+        "PA"
+      ],
+      "name": "NJ PBS",
+      "logo": "https://image.pbs.org/stations/wnjt-white-logo-AkB2CfP.png",
+      "url": "https://wnjtdt.lls.pbs.org/lls/wnjtdt/wnjtdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/4211290e-ce30-49e5-9be1-2c412c5b3278-dash",
+      "programs": [],
+      "description": ""
+    },
     "WPVD": {
       "states": [
         "CT",
@@ -745,6 +675,251 @@
       "logo": "https://image.pbs.org/stations/wsbe-white-logo-iTeDBxT.png",
       "url": "https://wsbedt.lls.pbs.org/lls/wsbedt/wsbedt-dash-drm/dash-drm.mpd",
       "license": "https://proxy.drm.pbs.org/license/widevine/8ef49703-72af-4204-a95b-de4c820e1f25-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WHYY": {
+      "states": [
+        "DE",
+        "MD",
+        "NJ",
+        "NY",
+        "PA",
+        "VA"
+      ],
+      "name": "WHYY",
+      "logo": "https://image.pbs.org/stations/whyy-white-logo-JaAkL3V.png",
+      "url": "https://whyydt.lls.pbs.org/lls/whyydt/whyydt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/cffc710e-35c4-4435-a544-424f2d335037-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WLVT": {
+      "states": [
+        "DE",
+        "MD",
+        "NJ",
+        "NY",
+        "PA"
+      ],
+      "name": "PBS39",
+      "logo": "https://image.pbs.org/stations/wlvt-black-logo-0DyVrFq.png",
+      "url": "https://wlvtdt.lls.pbs.org/lls/wlvtdt/wlvtdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/f0a899d3-f1b2-46b7-9f1d-2bf75db8b608-dash",
+      "programs": [],
+      "description": "Serving Eastern Pennsylvania and Western New Jersey."
+    },
+    "WPBA": {
+      "states": [
+        "GA"
+      ],
+      "name": "WABE",
+      "logo": "https://image.pbs.org/stations/wpba-black-logo-qBtH02z.png",
+      "url": "https://wabedt.lls.pbs.org/lls/wabedt/wabedt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/bc36b633-5514-4062-935d-9c8f400ebf4a-dash",
+      "programs": [],
+      "description": "Amplifying Atlanta"
+    },
+    "WRLK": {
+      "states": [
+        "GA",
+        "NC",
+        "SC"
+      ],
+      "name": "SCETV",
+      "logo": "https://image.pbs.org/stations/wrlk-black-logo-vH7CX5j.png",
+      "url": "https://wrlkdt.lls.pbs.org/lls/wrlkdt/wrlkdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/e8e77fe2-edc3-4ca6-a089-5418ca1878c4-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WUNC": {
+      "states": [
+        "GA",
+        "NC",
+        "SC",
+        "TN",
+        "VA"
+      ],
+      "name": "PBS NC",
+      "logo": "https://image.pbs.org/stations/wunc-white-logo-wqHDvYt.png",
+      "url": "https://wuncdt.lls.pbs.org/lls/wuncdt/wuncdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/52630c12-74f1-467c-97fa-d857cc324ab9-dash",
+      "programs": [],
+      "description": ""
+    },
+    "KHET": {
+      "states": [
+        "HI"
+      ],
+      "name": "PBS Hawai'i",
+      "logo": "https://image.pbs.org/stations/khet-black-logo-asw8qK2.png",
+      "url": "https://khetdt.lls.pbs.org/lls/khetdt/khetdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/91a2b86d-c975-4264-a86f-dd0dcc9d6cd7-dash",
+      "programs": [],
+      "description": "We advance learning and discovery through storytelling that profoundly touches people's lives. We bring the world to Hawaiʻi and Hawaiʻi to the world."
+    },
+    "WILL": {
+      "states": [
+        "IL",
+        "IN"
+      ],
+      "name": "WILL-TV",
+      "logo": "https://image.pbs.org/stations/will-white-logo-7CXf3gN.png",
+      "url": "https://willdt.lls.pbs.org/lls/willdt/willdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/829bdfe3-7878-4b00-855b-298e45fad13a-dash",
+      "programs": [],
+      "description": "Extraordinary Choices"
+    },
+    "WSIU": {
+      "states": [
+        "IL",
+        "IN",
+        "IA",
+        "KY",
+        "MO"
+      ],
+      "name": "WSIU",
+      "logo": "https://image.pbs.org/stations/wsiu-black-logo-A4GxaKJ.png",
+      "url": "https://wsiudt.lls.pbs.org/lls/wsiudt/wsiudt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/fd939e59-41ec-4139-bca4-e7a70fb092ac-dash",
+      "programs": [],
+      "description": "Powered by You"
+    },
+    "WTTW": {
+      "states": [
+        "IL",
+        "IN",
+        "MI",
+        "WI"
+      ],
+      "name": "WTTW",
+      "logo": "https://image.pbs.org/stations/wttw-black-logo-jCVyLO3.png",
+      "url": "https://wttwdt.lls.pbs.org/lls/wttwdt/wttwdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/22c50472-9384-4d1b-bea6-a143fc395db9-dash",
+      "programs": [],
+      "description": "Your Window to the World"
+    },
+    "WTVP": {
+      "states": [
+        "IL"
+      ],
+      "name": "WTVP",
+      "logo": null,
+      "url": "https://wtvpdt.lls.pbs.org/lls/wtvpdt/wtvpdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/9902f490-a646-466f-be44-8d23a35ba961-dash",
+      "programs": [],
+      "description": "Public Media for Central Illinois"
+    },
+    "WQPT": {
+      "states": [
+        "IL",
+        "IA"
+      ],
+      "name": "WQPT PBS",
+      "logo": "https://image.pbs.org/stations/wqpt-white-logo-y1VIikN.png",
+      "url": "https://wqptdt.lls.pbs.org/lls/wqptdt/wqptdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/578a9e52-4d5c-4e9d-be14-4752f09e5d7b-dash",
+      "programs": [],
+      "description": "Public Television for the Quad Cities Region"
+    },
+    "WYIN": {
+      "states": [
+        "IL",
+        "IN",
+        "MI"
+      ],
+      "name": "Lakeshore PBS",
+      "logo": "https://image.pbs.org/stations/wyin-black-logo-UViMgFh.png",
+      "url": "https://wyindt.lls.pbs.org/lls/wyindt/wyindt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/4fed4449-bd3c-46b7-9549-43f2d6f254da-dash",
+      "programs": [],
+      "description": ""
+    },
+    "KDIN": {
+      "states": [
+        "IL",
+        "IA",
+        "MN",
+        "MO",
+        "NE",
+        "SD",
+        "WI"
+      ],
+      "name": "Iowa PBS",
+      "logo": "https://image.pbs.org/stations/kdin-black-logo-uCDrgvI.png",
+      "url": "https://kdindt.lls.pbs.org/lls/kdindt/kdindt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/9ccb1227-f038-4224-9340-afbf6f98dd3a-dash",
+      "programs": [],
+      "description": "Iowa PBS is Iowa's statewide public broadcasting network, dedicated to providing quality media and services that educate, inform, enrich and inspire Iowans."
+    },
+    "KETC": {
+      "states": [
+        "IL",
+        "MO"
+      ],
+      "name": "Nine PBS",
+      "logo": "https://image.pbs.org/stations/ketc-white-logo-HZafCK6.png",
+      "url": "https://ketcdt.lls.pbs.org/lls/ketcdt/ketcdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/f9162979-164b-4b90-8fa0-294644426916-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WKLE": {
+      "states": [
+        "IL",
+        "IN",
+        "KY",
+        "MO",
+        "OH",
+        "TN",
+        "WV",
+        "VA"
+      ],
+      "name": "KET",
+      "logo": "https://image.pbs.org/stations/wkgb-black-logo-PUOpiXz.png",
+      "url": "https://wkledt.lls.pbs.org/lls/wkledt/wkledt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/1d298d33-97b1-4eb4-95f7-ad7989a2be37-dash",
+      "programs": [],
+      "description": "Where Learning Comes to Life"
+    },
+    "WMVS": {
+      "states": [
+        "IL",
+        "WI"
+      ],
+      "name": "MILWAUKEE PBS",
+      "logo": "https://image.pbs.org/stations/wmvs-black-logo-HirpKd4.png",
+      "url": "https://wmvsdt.lls.pbs.org/lls/wmvsdt/wmvsdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/f0bec590-7c64-43fd-81f2-ddb149d0125f-dash",
+      "programs": [],
+      "description": "WMVS/WMVT"
+    },
+    "WNIN": {
+      "states": [
+        "IL",
+        "IN",
+        "KY"
+      ],
+      "name": "WNIN PBS",
+      "logo": "https://image.pbs.org/stations/wnin-black-logo-Ab7dWAF.png",
+      "url": "https://wnindt.lls.pbs.org/lls/wnindt/wnindt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/5b170297-8bef-4cd1-9f03-752e84c62f4d-dash",
+      "programs": [],
+      "description": "Experience the Best!"
+    },
+    "WPNE": {
+      "states": [
+        "IL",
+        "IA",
+        "MI",
+        "MN",
+        "WI"
+      ],
+      "name": "PBS Wisconsin",
+      "logo": "https://image.pbs.org/stations/wpne-white-logo-usOgOxh.png",
+      "url": "https://wpnedt.lls.pbs.org/lls/wpnedt/wpnedt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/e881d1da-52cc-4676-949d-6b10a8436df6-dash",
       "programs": [],
       "description": ""
     },
@@ -805,17 +980,6 @@
       "programs": [],
       "description": "Engage. Enlighten. Entertain."
     },
-    "KHET": {
-      "states": [
-        "HI"
-      ],
-      "name": "PBS Hawai'i",
-      "logo": "https://image.pbs.org/stations/khet-black-logo-asw8qK2.png",
-      "url": "https://khetdt.lls.pbs.org/lls/khetdt/khetdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/91a2b86d-c975-4264-a86f-dd0dcc9d6cd7-dash",
-      "programs": [],
-      "description": "We advance learning and discovery through storytelling that profoundly touches people's lives. We bring the world to Hawaiʻi and Hawaiʻi to the world."
-    },
     "WGTE": {
       "states": [
         "IN",
@@ -865,19 +1029,6 @@
       "programs": [],
       "description": ""
     },
-    "WNIN": {
-      "states": [
-        "IN",
-        "IL",
-        "KY"
-      ],
-      "name": "WNIN PBS",
-      "logo": "https://image.pbs.org/stations/wnin-black-logo-Ab7dWAF.png",
-      "url": "https://wnindt.lls.pbs.org/lls/wnindt/wnindt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/5b170297-8bef-4cd1-9f03-752e84c62f4d-dash",
-      "programs": [],
-      "description": "Experience the Best!"
-    },
     "WNIT": {
       "states": [
         "IN",
@@ -926,36 +1077,6 @@
       "programs": [],
       "description": "Educate, Inform, Entertain, and Inspire."
     },
-    "WILL": {
-      "states": [
-        "IN",
-        "IL"
-      ],
-      "name": "WILL-TV",
-      "logo": "https://image.pbs.org/stations/will-white-logo-7CXf3gN.png",
-      "url": "https://willdt.lls.pbs.org/lls/willdt/willdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/829bdfe3-7878-4b00-855b-298e45fad13a-dash",
-      "programs": [],
-      "description": "Extraordinary Choices"
-    },
-    "WKLE": {
-      "states": [
-        "IN",
-        "IL",
-        "KY",
-        "MO",
-        "OH",
-        "TN",
-        "VA",
-        "WV"
-      ],
-      "name": "KET",
-      "logo": "https://image.pbs.org/stations/wkgb-black-logo-PUOpiXz.png",
-      "url": "https://wkledt.lls.pbs.org/lls/wkledt/wkledt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/1d298d33-97b1-4eb4-95f7-ad7989a2be37-dash",
-      "programs": [],
-      "description": "Where Learning Comes to Life"
-    },
     "WPTD": {
       "states": [
         "IN",
@@ -968,135 +1089,6 @@
       "license": "https://proxy.drm.pbs.org/license/widevine/57f6c28b-f6fc-4dd5-8968-3f19e024675f-dash",
       "programs": [],
       "description": ""
-    },
-    "WSIU": {
-      "states": [
-        "IN",
-        "IA",
-        "IL",
-        "KY",
-        "MO"
-      ],
-      "name": "WSIU",
-      "logo": "https://image.pbs.org/stations/wsiu-black-logo-A4GxaKJ.png",
-      "url": "https://wsiudt.lls.pbs.org/lls/wsiudt/wsiudt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/fd939e59-41ec-4139-bca4-e7a70fb092ac-dash",
-      "programs": [],
-      "description": "Powered by You"
-    },
-    "WTTW": {
-      "states": [
-        "IN",
-        "IL",
-        "MI",
-        "WI"
-      ],
-      "name": "WTTW",
-      "logo": "https://image.pbs.org/stations/wttw-black-logo-jCVyLO3.png",
-      "url": "https://wttwdt.lls.pbs.org/lls/wttwdt/wttwdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/22c50472-9384-4d1b-bea6-a143fc395db9-dash",
-      "programs": [],
-      "description": "Your Window to the World"
-    },
-    "WYIN": {
-      "states": [
-        "IN",
-        "IL",
-        "MI"
-      ],
-      "name": "Lakeshore PBS",
-      "logo": "https://image.pbs.org/stations/wyin-black-logo-UViMgFh.png",
-      "url": "https://wyindt.lls.pbs.org/lls/wyindt/wyindt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/4fed4449-bd3c-46b7-9549-43f2d6f254da-dash",
-      "programs": [],
-      "description": ""
-    },
-    "KDIN": {
-      "states": [
-        "IA",
-        "IL",
-        "MN",
-        "MO",
-        "NE",
-        "SD",
-        "WI"
-      ],
-      "name": "Iowa PBS",
-      "logo": "https://image.pbs.org/stations/kdin-black-logo-uCDrgvI.png",
-      "url": "https://kdindt.lls.pbs.org/lls/kdindt/kdindt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/9ccb1227-f038-4224-9340-afbf6f98dd3a-dash",
-      "programs": [],
-      "description": "Iowa PBS is Iowa's statewide public broadcasting network, dedicated to providing quality media and services that educate, inform, enrich and inspire Iowans."
-    },
-    "KUSD": {
-      "states": [
-        "IA",
-        "MN",
-        "NE",
-        "ND",
-        "SD",
-        "WY"
-      ],
-      "name": "SDPB",
-      "logo": "https://image.pbs.org/stations/kusd-white-logo-l0IJ2A8.png",
-      "url": "https://kusddt.lls.pbs.org/lls/kusddt/kusddt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/96fb1223-6432-47d8-ac6c-beb861d2098b-dash",
-      "programs": [],
-      "description": "Learn. Dream. Grow."
-    },
-    "KWCM": {
-      "states": [
-        "IA",
-        "MN",
-        "ND",
-        "SD"
-      ],
-      "name": "Pioneer PBS",
-      "logo": null,
-      "url": "https://kwcmdt.lls.pbs.org/lls/kwcmdt/kwcmdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/3e66a151-d51b-4908-9551-59420445b89b-dash",
-      "programs": [],
-      "description": "Our region, your stories."
-    },
-    "WPNE": {
-      "states": [
-        "IA",
-        "IL",
-        "MI",
-        "MN",
-        "WI"
-      ],
-      "name": "PBS Wisconsin",
-      "logo": "https://image.pbs.org/stations/wpne-white-logo-usOgOxh.png",
-      "url": "https://wpnedt.lls.pbs.org/lls/wpnedt/wpnedt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/e881d1da-52cc-4676-949d-6b10a8436df6-dash",
-      "programs": [],
-      "description": ""
-    },
-    "KTCA": {
-      "states": [
-        "IA",
-        "MN",
-        "WI"
-      ],
-      "name": "Minnesota PBS",
-      "logo": "https://image.pbs.org/stations/ktca-white-logo-pRSqmad.png",
-      "url": "https://ktcadt.lls.pbs.org/lls/ktcadt/ktcadt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/39e4fe71-a415-4a62-935e-3424f313e2d9-dash",
-      "programs": [],
-      "description": "Enriching lives and strengthening our community through the power of the media."
-    },
-    "WQPT": {
-      "states": [
-        "IA",
-        "IL"
-      ],
-      "name": "WQPT PBS",
-      "logo": "https://image.pbs.org/stations/wqpt-white-logo-y1VIikN.png",
-      "url": "https://wqptdt.lls.pbs.org/lls/wqptdt/wqptdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/578a9e52-4d5c-4e9d-be14-4752f09e5d7b-dash",
-      "programs": [],
-      "description": "Public Television for the Quad Cities Region"
     },
     "KPTS": {
       "states": [
@@ -1133,40 +1125,158 @@
       "programs": [],
       "description": "Your Stories. Big Picture."
     },
-    "WTVP": {
+    "WCBB": {
       "states": [
-        "IL"
+        "ME",
+        "MA",
+        "NH"
       ],
-      "name": "WTVP",
-      "logo": null,
-      "url": "https://wtvpdt.lls.pbs.org/lls/wtvpdt/wtvpdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/9902f490-a646-466f-be44-8d23a35ba961-dash",
-      "programs": [],
-      "description": "Public Media for Central Illinois"
-    },
-    "KETC": {
-      "states": [
-        "IL",
-        "MO"
-      ],
-      "name": "Nine PBS",
-      "logo": "https://image.pbs.org/stations/ketc-white-logo-HZafCK6.png",
-      "url": "https://ketcdt.lls.pbs.org/lls/ketcdt/ketcdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/f9162979-164b-4b90-8fa0-294644426916-dash",
+      "name": "Maine PBS",
+      "logo": "https://image.pbs.org/stations/wcbb-black-logo-fMh1i01.png",
+      "url": "https://wcbbdt.lls.pbs.org/lls/wcbbdt/wcbbdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/0d61938a-fe4b-43ff-89d5-59d769e148de-dash",
       "programs": [],
       "description": ""
     },
-    "WMVS": {
+    "WENH": {
       "states": [
-        "IL",
+        "ME",
+        "MA",
+        "NH",
+        "VT"
+      ],
+      "name": "NHPBS",
+      "logo": "https://image.pbs.org/stations/wenh-white-logo-FjbaU4H.png",
+      "url": "https://wenhdt.lls.pbs.org/lls/wenhdt/wenhdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/86dcf623-1b29-4400-a9c1-8178800d041e-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WETK": {
+      "states": [
+        "ME",
+        "MA",
+        "NH",
+        "NY",
+        "VT"
+      ],
+      "name": "Vermont Public",
+      "logo": "https://image.pbs.org/stations/wetk-white-logo-sIy9vEz.png",
+      "url": "https://wetkdt.lls.pbs.org/lls/wetkdt/wetkdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/fa9a0d9d-5fa2-4593-99f6-af5722fee636-dash",
+      "programs": [],
+      "description": "Stories from every corner."
+    },
+    "WYES": {
+      "states": [
+        "LA",
+        "MS"
+      ],
+      "name": "WYES",
+      "logo": "https://image.pbs.org/stations/wyes-black-logo-eNCfa9p.png",
+      "url": "https://wyesdt.lls.pbs.org/lls/wyesdt/wyesdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/690b7f7c-3567-47ac-9bc8-15e71b7ecd09-dash",
+      "programs": [],
+      "description": "Television With a Vision Of What Television Can Be"
+    },
+    "KUSD": {
+      "states": [
+        "IA",
+        "MN",
+        "NE",
+        "ND",
+        "SD",
+        "WY"
+      ],
+      "name": "SDPB",
+      "logo": "https://image.pbs.org/stations/kusd-white-logo-l0IJ2A8.png",
+      "url": "https://kusddt.lls.pbs.org/lls/kusddt/kusddt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/96fb1223-6432-47d8-ac6c-beb861d2098b-dash",
+      "programs": [],
+      "description": "Learn. Dream. Grow."
+    },
+    "KWCM": {
+      "states": [
+        "IA",
+        "MN",
+        "ND",
+        "SD"
+      ],
+      "name": "Pioneer PBS",
+      "logo": null,
+      "url": "https://kwcmdt.lls.pbs.org/lls/kwcmdt/kwcmdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/3e66a151-d51b-4908-9551-59420445b89b-dash",
+      "programs": [],
+      "description": "Our region, your stories."
+    },
+    "KTCA": {
+      "states": [
+        "IA",
+        "MN",
         "WI"
       ],
-      "name": "MILWAUKEE PBS",
-      "logo": "https://image.pbs.org/stations/wmvs-black-logo-HirpKd4.png",
-      "url": "https://wmvsdt.lls.pbs.org/lls/wmvsdt/wmvsdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/f0bec590-7c64-43fd-81f2-ddb149d0125f-dash",
+      "name": "Minnesota PBS",
+      "logo": "https://image.pbs.org/stations/ktca-white-logo-pRSqmad.png",
+      "url": "https://ktcadt.lls.pbs.org/lls/ktcadt/ktcadt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/39e4fe71-a415-4a62-935e-3424f313e2d9-dash",
       "programs": [],
-      "description": "WMVS/WMVT"
+      "description": "Enriching lives and strengthening our community through the power of the media."
+    },
+    "WCVE": {
+      "states": [
+        "MD",
+        "WV",
+        "VA"
+      ],
+      "name": "VPM",
+      "logo": "https://image.pbs.org/stations/wcve-black-logo-nseuVHp.png",
+      "url": "https://wcvedt.lls.pbs.org/lls/wcvedt/wcvedt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/edee7a62-54b1-4dc3-be19-83ce659461ea-dash",
+      "programs": [],
+      "description": "Virginia's home for Public Media"
+    },
+    "WITF": {
+      "states": [
+        "MD",
+        "PA",
+        "WV"
+      ],
+      "name": "WITF",
+      "logo": "https://image.pbs.org/stations/witf-white-logo-J7MdTvi.png",
+      "url": "https://witfdt.lls.pbs.org/lls/witfdt/witfdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/e9b2f03a-9946-4718-83b7-5067f8ea5ebd-dash",
+      "programs": [],
+      "description": "Live Inspired"
+    },
+    "WQED": {
+      "states": [
+        "MD",
+        "OH",
+        "PA",
+        "WV"
+      ],
+      "name": "WQED",
+      "logo": "https://image.pbs.org/stations/wqed-white-logo-8ri6m6s.png",
+      "url": "https://wqeddt.lls.pbs.org/lls/wqeddt/wqeddt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/4b9316df-4089-4efc-b12b-73d300431f1a-dash",
+      "programs": [],
+      "description": ""
+    },
+    "WVPB": {
+      "states": [
+        "MD",
+        "KY",
+        "OH",
+        "PA",
+        "WV",
+        "VA"
+      ],
+      "name": "WVPB",
+      "logo": "https://image.pbs.org/stations/wvpb-black-logo-BH7rjgq.png",
+      "url": "https://wvpbdt.lls.pbs.org/lls/wvpbdt/wvpbdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/2f521f3c-746d-469b-9d77-572900603a99-dash",
+      "programs": [],
+      "description": "Telling West Virginia's Story"
     },
     "WKYU": {
       "states": [
@@ -1217,116 +1327,6 @@
       "license": "https://proxy.drm.pbs.org/license/widevine/dbcc4446-3b10-42a2-b777-d4fc8a59dc6b-dash",
       "programs": [],
       "description": "Nashville PBS (WNPT) is Nashville's independent nonprofit PBS station."
-    },
-    "WVPB": {
-      "states": [
-        "KY",
-        "MD",
-        "OH",
-        "PA",
-        "VA",
-        "WV"
-      ],
-      "name": "WVPB",
-      "logo": "https://image.pbs.org/stations/wvpb-black-logo-BH7rjgq.png",
-      "url": "https://wvpbdt.lls.pbs.org/lls/wvpbdt/wvpbdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/2f521f3c-746d-469b-9d77-572900603a99-dash",
-      "programs": [],
-      "description": "Telling West Virginia's Story"
-    },
-    "WCBB": {
-      "states": [
-        "ME",
-        "MA",
-        "NH"
-      ],
-      "name": "Maine PBS",
-      "logo": "https://image.pbs.org/stations/wcbb-black-logo-fMh1i01.png",
-      "url": "https://wcbbdt.lls.pbs.org/lls/wcbbdt/wcbbdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/0d61938a-fe4b-43ff-89d5-59d769e148de-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WENH": {
-      "states": [
-        "ME",
-        "MA",
-        "NH",
-        "VT"
-      ],
-      "name": "NHPBS",
-      "logo": "https://image.pbs.org/stations/wenh-white-logo-FjbaU4H.png",
-      "url": "https://wenhdt.lls.pbs.org/lls/wenhdt/wenhdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/86dcf623-1b29-4400-a9c1-8178800d041e-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WETK": {
-      "states": [
-        "ME",
-        "MA",
-        "NH",
-        "NY",
-        "VT"
-      ],
-      "name": "Vermont Public",
-      "logo": "https://image.pbs.org/stations/wetk-white-logo-sIy9vEz.png",
-      "url": "https://wetkdt.lls.pbs.org/lls/wetkdt/wetkdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/fa9a0d9d-5fa2-4593-99f6-af5722fee636-dash",
-      "programs": [],
-      "description": "Stories from every corner."
-    },
-    "WCVE": {
-      "states": [
-        "MD",
-        "VA",
-        "WV"
-      ],
-      "name": "VPM",
-      "logo": "https://image.pbs.org/stations/wcve-black-logo-nseuVHp.png",
-      "url": "https://wcvedt.lls.pbs.org/lls/wcvedt/wcvedt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/edee7a62-54b1-4dc3-be19-83ce659461ea-dash",
-      "programs": [],
-      "description": "Virginia's home for Public Media"
-    },
-    "WITF": {
-      "states": [
-        "MD",
-        "PA",
-        "WV"
-      ],
-      "name": "WITF",
-      "logo": "https://image.pbs.org/stations/witf-white-logo-J7MdTvi.png",
-      "url": "https://witfdt.lls.pbs.org/lls/witfdt/witfdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/e9b2f03a-9946-4718-83b7-5067f8ea5ebd-dash",
-      "programs": [],
-      "description": "Live Inspired"
-    },
-    "WQED": {
-      "states": [
-        "MD",
-        "OH",
-        "PA",
-        "WV"
-      ],
-      "name": "WQED",
-      "logo": "https://image.pbs.org/stations/wqed-white-logo-8ri6m6s.png",
-      "url": "https://wqeddt.lls.pbs.org/lls/wqeddt/wqeddt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/4b9316df-4089-4efc-b12b-73d300431f1a-dash",
-      "programs": [],
-      "description": ""
-    },
-    "WYES": {
-      "states": [
-        "LA",
-        "MS"
-      ],
-      "name": "WYES",
-      "logo": "https://image.pbs.org/stations/wyes-black-logo-eNCfa9p.png",
-      "url": "https://wyesdt.lls.pbs.org/lls/wyesdt/wyesdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/690b7f7c-3567-47ac-9bc8-15e71b7ecd09-dash",
-      "programs": [],
-      "description": "Television With a Vision Of What Television Can Be"
     },
     "WCMU": {
       "states": [
@@ -1469,67 +1469,6 @@
       "programs": [],
       "description": ""
     },
-    "KENW": {
-      "states": [
-        "NM",
-        "TX"
-      ],
-      "name": "KENW",
-      "logo": "https://image.pbs.org/stations/kenw-white-logo-GTGr42X.png",
-      "url": "https://kenwdt.lls.pbs.org/lls/kenwdt/kenwdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/f179e7e6-fa37-4b89-95ed-2aca7e093982-dash",
-      "programs": [],
-      "description": "Public Television for Eastern NM & West Texas"
-    },
-    "KRWG": {
-      "states": [
-        "NM",
-        "TX"
-      ],
-      "name": "KRWG Public Media",
-      "logo": "https://image.pbs.org/stations/krwg-black-logo-UBNw3g6.png",
-      "url": "https://krwgdt.lls.pbs.org/lls/krwgdt/krwgdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/4f6c1fc9-455c-4bee-b81a-81e6db77c4c2-dash",
-      "programs": [],
-      "description": "KRWG Public Media"
-    },
-    "KACV": {
-      "states": [
-        "NM",
-        "OK",
-        "TX"
-      ],
-      "name": "Panhandle PBS",
-      "logo": "https://image.pbs.org/stations/kacv-black-logo-xqncCDm.png",
-      "url": "https://kacvdt.lls.pbs.org/lls/kacvdt/kacvdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/c38b1cc0-f31e-422d-99d1-2cdf90c0ce14-dash",
-      "programs": [],
-      "description": ""
-    },
-    "KCOS": {
-      "states": [
-        "NM",
-        "TX"
-      ],
-      "name": "KCOS",
-      "logo": "https://image.pbs.org/stations/kcos-white-logo-HDZ7l0p.png",
-      "url": "https://kcosdt.lls.pbs.org/lls/kcosdt/kcosdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/4be9fdd3-32c6-4ecd-bf9b-2d2f1b1a12e4-dash",
-      "programs": [],
-      "description": ""
-    },
-    "KPBT": {
-      "states": [
-        "NM",
-        "TX"
-      ],
-      "name": "Basin PBS",
-      "logo": "https://image.pbs.org/stations/kpbt-white-logo-wtZ2jvy.png",
-      "url": "https://kpbtdt.lls.pbs.org/lls/kpbtdt/kpbtdt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/03627652-598a-4808-9bdb-e0f519e43665-dash",
-      "programs": [],
-      "description": "Public Television for the Permian Basin"
-    },
     "WCFE": {
       "states": [
         "NY",
@@ -1634,6 +1573,67 @@
       "programs": [],
       "description": ""
     },
+    "KENW": {
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "name": "KENW",
+      "logo": "https://image.pbs.org/stations/kenw-white-logo-GTGr42X.png",
+      "url": "https://kenwdt.lls.pbs.org/lls/kenwdt/kenwdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/f179e7e6-fa37-4b89-95ed-2aca7e093982-dash",
+      "programs": [],
+      "description": "Public Television for Eastern NM & West Texas"
+    },
+    "KRWG": {
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "name": "KRWG Public Media",
+      "logo": "https://image.pbs.org/stations/krwg-black-logo-UBNw3g6.png",
+      "url": "https://krwgdt.lls.pbs.org/lls/krwgdt/krwgdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/4f6c1fc9-455c-4bee-b81a-81e6db77c4c2-dash",
+      "programs": [],
+      "description": "KRWG Public Media"
+    },
+    "KACV": {
+      "states": [
+        "NM",
+        "OK",
+        "TX"
+      ],
+      "name": "Panhandle PBS",
+      "logo": "https://image.pbs.org/stations/kacv-black-logo-xqncCDm.png",
+      "url": "https://kacvdt.lls.pbs.org/lls/kacvdt/kacvdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/c38b1cc0-f31e-422d-99d1-2cdf90c0ce14-dash",
+      "programs": [],
+      "description": ""
+    },
+    "KCOS": {
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "name": "KCOS",
+      "logo": "https://image.pbs.org/stations/kcos-white-logo-HDZ7l0p.png",
+      "url": "https://kcosdt.lls.pbs.org/lls/kcosdt/kcosdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/4be9fdd3-32c6-4ecd-bf9b-2d2f1b1a12e4-dash",
+      "programs": [],
+      "description": ""
+    },
+    "KPBT": {
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "name": "Basin PBS",
+      "logo": "https://image.pbs.org/stations/kpbt-white-logo-wtZ2jvy.png",
+      "url": "https://kpbtdt.lls.pbs.org/lls/kpbtdt/kpbtdt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/03627652-598a-4808-9bdb-e0f519e43665-dash",
+      "programs": [],
+      "description": "Public Television for the Permian Basin"
+    },
     "WTVI": {
       "states": [
         "NC",
@@ -1649,8 +1649,8 @@
     "WBRA": {
       "states": [
         "NC",
-        "VA",
-        "WV"
+        "WV",
+        "VA"
       ],
       "name": "Blue Ridge/Appalachia VA",
       "logo": "https://image.pbs.org/stations/wbra-white-logo-q6iD5hi.png",
@@ -1670,6 +1670,18 @@
       "license": "https://proxy.drm.pbs.org/license/widevine/2744f272-cfeb-44e7-bed0-9cc38ee880d8-dash",
       "programs": [],
       "description": "The Public Telecommunications Center for Hampton Roads"
+    },
+    "KERA": {
+      "states": [
+        "OK",
+        "TX"
+      ],
+      "name": "KERA",
+      "logo": "https://image.pbs.org/stations/kera-white-logo-D4EDmrO.png",
+      "url": "https://keradt.lls.pbs.org/lls/keradt/keradt-dash-drm/dash-drm.mpd",
+      "license": "https://proxy.drm.pbs.org/license/widevine/5b1dd955-b7de-41f4-85e6-791e80b78ab0-dash",
+      "programs": [],
+      "description": "Go Public."
     },
     "WNEO": {
       "states": [
@@ -1718,18 +1730,6 @@
       "license": "https://proxy.drm.pbs.org/license/widevine/355615a7-50af-4fcd-9617-dcf554092dca-dash",
       "programs": [],
       "description": "Where You Belong"
-    },
-    "KERA": {
-      "states": [
-        "OK",
-        "TX"
-      ],
-      "name": "KERA",
-      "logo": "https://image.pbs.org/stations/kera-white-logo-D4EDmrO.png",
-      "url": "https://keradt.lls.pbs.org/lls/keradt/keradt-dash-drm/dash-drm.mpd",
-      "license": "https://proxy.drm.pbs.org/license/widevine/5b1dd955-b7de-41f4-85e6-791e80b78ab0-dash",
-      "programs": [],
-      "description": "Go Public."
     },
     "KBTC": {
       "states": [
